@@ -1,0 +1,3 @@
+module.exports=[3356,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(26215);a.n(d("[project]/landing2-manomayasparkles-website/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},54983,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(26215);a.n(d("[project]/landing2-manomayasparkles-website/node_modules/next/dist/client/components/builtin/global-error.js"))},99659,a=>{"use strict";a.i(3356);var b=a.i(54983);a.n(b)},37258,a=>{a.n(a.i(99659))}];
+
+//# sourceMappingURL=11bg_next_dist_client_components_builtin_global-error_0-.24ln.js.map

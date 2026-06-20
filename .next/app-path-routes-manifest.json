@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/blog/route": "/api/blog",
+  "/api/categories/route": "/api/categories",
+  "/api/contact/route": "/api/contact",
+  "/api/health/route": "/api/health",
+  "/api/newsletter/route": "/api/newsletter",
+  "/api/products/route": "/api/products",
+  "/page": "/"
+}

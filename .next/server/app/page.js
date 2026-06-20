@@ -1,0 +1,13 @@
+var R=require("../chunks/ssr/[turbopack]_runtime.js")("server/app/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0dk7k4c._.js")
+R.c("server/chunks/ssr/11bg_next_dist_esm_build_templates_app-page_0tc6y_v.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0m~2pq8._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0b.t5._._.js")
+R.c("server/chunks/ssr/landing2-manomayasparkles-website_src_app_layout_tsx_0bpb.58._.js")
+R.c("server/chunks/ssr/11bg_next_dist_client_components_0vv~f7j._.js")
+R.c("server/chunks/ssr/11bg_next_dist_client_components_builtin_forbidden_0sjmjts.js")
+R.c("server/chunks/ssr/11bg_next_dist_client_components_builtin_unauthorized_0ghh1c~.js")
+R.c("server/chunks/ssr/11bg_next_dist_client_components_builtin_global-error_0-.24ln.js")
+R.c("server/chunks/ssr/landing2-manomayasparkles-website__next-internal_server_app_page_actions_0wpzzng.js")
+R.m(89998)
+module.exports=R.m(89998).exports
